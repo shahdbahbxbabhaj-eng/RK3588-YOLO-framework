@@ -1,0 +1,18 @@
+{
+  "name": "delta_320",
+  "imgsz": 320,
+  "nc": 7,
+  "names": ["diren", "direntoubu", "duiyou", "xiaobing", "daodi", "bachan", "bachangtou"],
+  "layout": "decoded2",
+  "outputs": [[1, 4, 2100], [1, 7, 2100]],
+  "roles": {
+    "critical": [1, 6],
+    "body": [0, 3, 5],
+    "friendly": [2],
+    "ignore": [4]
+  },
+  "sha256": "fae2c1347789b440d508f4d430584cd9ef38bcb42fbce9788ad35196440596e4",
+  "bytes": 9769127,
+  "source": "7-class fine-tune -> 2-output ONNX (boxes,scores) -> RKNN INT8 (toolkit 2.3.0, rk3588)",
+  "created": "2026-12-12"
+}

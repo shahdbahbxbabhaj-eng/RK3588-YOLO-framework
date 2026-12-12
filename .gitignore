@@ -1,0 +1,43 @@
+# --- runtime / build ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# --- local machine facts (never publish) ---
+configs/machine.yaml
+
+# --- data & models (large, user supplied) ---
+data/datasets/**
+data/captures/**
+data/calib/**
+data/sessions/**
+!data/**/.gitkeep
+!data/README.md
+# the 200-frame sample set ships with the repository
+!data/datasets/sample/
+!data/datasets/sample/**
+
+# --- release staging (uploaded to GitHub Releases, never committed) ---
+dist/
+
+runs/
+workspace/
+models/**/*.onnx
+models/**/*.pt
+models/**/export/
+
+# --- keep the shipped RKNN models ---
+!models/**/model.rknn
+
+# --- misc ---
+*.log
+*.csv
+!tests/fixtures/**/*.csv
+.DS_Store
+Thumbs.db

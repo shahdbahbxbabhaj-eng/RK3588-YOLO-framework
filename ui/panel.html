@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024, height=600, initial-scale=1">
+<title>rkaim</title>
+<link rel="stylesheet" href="/panel.css">
+</head>
+<body>
+<header>
+  <div class="brand">rkaim<span id="profile">-</span></div>
+  <div class="telemetry">
+    <span id="fps">-- fps</span>
+    <span id="lat">-- ms</span>
+    <span id="det">--</span>
+    <span id="state" class="pill">IDLE</span>
+  </div>
+</header>
+
+<main>
+  <section class="preview">
+    <img id="stream" src="/stream.mjpg" alt="live preview">
+    <div class="hint">拖不动的滑块一律不要，全部用大按钮。</div>
+  </section>
+
+  <section class="controls">
+    <div class="row">
+      <button id="btn-track" class="big">追踪 <b>OFF</b></button>
+      <button id="btn-fire" class="big">点射 <b>OFF</b></button>
+    </div>
+
+    <div class="group">
+      <label>瞄点</label>
+      <div class="seg">
+        <button data-part="head">头部</button>
+        <button data-part="chest">胸部</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <label>丢头兜底</label>
+      <div class="seg">
+        <button data-fb="prior">用先验</button>
+        <button data-fb="chest">打胸</button>
+        <button data-fb="none">放弃</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <label>准心圈 <em id="v-fov">--</em></label>
+      <div class="seg">
+        <button data-fov="-10">−</button>
+        <button data-fov="10">＋</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <label>人手味 <em id="v-hum">--</em></label>
+      <div class="seg">
+        <button data-hum="-0.05">−</button>
+        <button data-hum="0.05">＋</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <label>预压枪 <em id="v-rc">--</em></label>
+      <div class="seg">
+        <button data-rc="-2">−</button>
+        <button data-rc="2">＋</button>
+      </div>
+    </div>
+
+    <div class="row">
+      <button id="btn-cal" class="act">自动标定 <b id="v-px2cnt">--</b></button>
+      <button id="btn-stop" class="danger">停止引擎 <b>2 次</b></button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span id="msg">就绪</span>
+  <span id="vtx">-</span>
+</footer>
+
+<script src="/panel.js"></script>
+</body>
+</html>

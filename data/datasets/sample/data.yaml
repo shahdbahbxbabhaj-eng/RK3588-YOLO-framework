@@ -1,0 +1,12 @@
+path: .
+train: images
+val: images
+nc: 7
+names:
+  - diren
+  - direntoubu
+  - duiyou
+  - xiaobing
+  - daodi
+  - bachan
+  - bachangtou

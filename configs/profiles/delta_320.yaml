@@ -1,0 +1,85 @@
+name: delta_320
+note: generated from the board profile dump; these are the values that were in use
+imgsz: 320
+nc: 7
+state:
+  profile_name: delta_320
+  display_name: 三角洲 · 7 类
+  model_file: delta_320_i8.rknn
+  imgsz: 320
+  nc: 7
+  class_roles:
+    critical:
+    - 1
+    - 6
+    body:
+    - 0
+    - 3
+    - 5
+    friendly:
+    - 2
+    ignore:
+    - 4
+  aim_mode: head_smart
+  aim_y_bias: 0.0
+  head_anchor_ratio: 0.13
+  chest_anchor_ratio: 0.3
+  enable_body: true
+  enable_friendly_veto: true
+  enable_ignore_down: true
+  roi_px: 480.0
+  fov_radius: 128.0
+  conf_thres: 0.45
+  px2cnt: 0.8
+  px2cnt_calib: 0.8
+  focal_px: 1280.0
+  kp_far: 0.5
+  kp_near: 0.15
+  pre_delay_s: 0.014
+  humanize: 0.25
+  auto_gain: 0.0
+  crop_mode: 0.0
+  aim_part: head
+  head_fallback: prior
+  prone_guard: 1.0
+  prone_hw: 0.8
+  react_min_s: 0.0
+  react_max_s: 0.0
+  hid_jitter: 0.25
+  far_chest_h: 0.0
+  miss_ratio: 0.0
+  aim_smooth: 0.1
+  track_speed_px_s: 120.0
+  smooth_below_px_s: 80.0
+  lead_max_s: 0.15
+  switch_margin_px: 0.0
+  switch_frames: 6.0
+  kf_always: 1.0
+  track_boost: 0.0
+  track_kp: 0.65
+  lead_extra_s: 0.045
+  max_lead_px: 120.0
+  lead_speed_cap: 1000.0
+  lead_min_speed: 150.0
+  lead_cut_px: 150.0
+  kf_max_speed: 2200.0
+  deadzone_px: 1.5
+  lock_gate_px: 50.0
+  miss_frames: 30.0
+  acquire_confirm_frames: 2.0
+  min_box_px: 8.0
+  soft_follow: 0.0
+  ballistic_on: 0.0
+  muzzle_mps: 800.0
+  zero_m: 50.0
+  target_h_m: 1.7
+  aim_dx: 0.0
+  aim_dy: 0.0
+  recoil_on: 1.0
+  recoil_px: 18.0
+  recoil_h_px: 0.0
+  recoil_ms: 70.0
+  recoil_recover: 0.1
+  reticle_on: 0.0
+  reticle_gain: 1.0
+  switch_same_px: 25.0

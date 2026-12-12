@@ -1,0 +1,26 @@
+# Normalise line endings: everyone gets LF, including Windows clones.
+# The board scripts and the Python sources must not carry CRLF.
+* text=auto eol=lf
+
+*.sh        text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+*.yaml      text eol=lf
+*.yml       text eol=lf
+*.json      text eol=lf
+*.toml      text eol=lf
+*.in        text eol=lf
+Makefile    text eol=lf
+.gitignore  text eol=lf
+
+# PowerShell keeps CRLF so it behaves in Windows tooling
+*.ps1       text eol=crlf
+
+# Binary assets: never touch them
+*.rknn      binary
+*.onnx      binary
+*.pt        binary
+*.jpg       binary
+*.jpeg      binary
+*.png       binary
+*.zip       binary

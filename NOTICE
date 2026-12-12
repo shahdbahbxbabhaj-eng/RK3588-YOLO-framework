@@ -1,0 +1,32 @@
+rkaim — RK3588 vision-servo + USB HID passthrough framework
+Copyright 2026 rkaim contributors
+
+This product includes software and models under two licenses.
+
+1. Apache License 2.0 (see LICENSE)
+   Applies to: rkaim/protocol.py, rkaim/model.py, rkaim/config.py, rkaim/cli.py,
+   rkaim/aim/**, rkaim/board/**, rkaim/pc/**, ui/**, connect/**, hardware/**,
+   tests/**.
+
+2. GNU Affero General Public License v3.0 (see LICENSE-AGPL)
+   Applies to: rkaim/train/**, models/**/model.rknn, models/**/model.onnx,
+   data/datasets/** where redistributed.
+   Reason: the training and export path uses Ultralytics YOLO (AGPL-3.0), and the
+   derived weights are released on the same terms.
+
+Third-party components that are NOT redistributed by this repository:
+
+  * RKNN-Toolkit2 / RKNN-Toolkit-Lite2 — proprietary Rockchip SDKs. Install them
+    from Rockchip / your board vendor. No binaries or wheels are included here.
+  * Ultralytics YOLO — AGPL-3.0, installed as the optional `train` extra.
+  * OpenCV, NumPy, PyYAML, mss, dxcam — under their own licenses.
+
+Dataset notice
+
+  The Delta Force dataset published alongside this repository consists of game
+  screenshots. Copyright in the imagery belongs to the game publisher; it is
+  published for model-training research. The repository ships no game binaries,
+  no game assets and no anti-cheat circumvention.
+
+Trademarks are the property of their respective owners. No affiliation with, or
+endorsement by, any hardware vendor or game publisher is implied.

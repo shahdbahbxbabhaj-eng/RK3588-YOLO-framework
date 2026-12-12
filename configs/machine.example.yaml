@@ -1,0 +1,17 @@
+# Copy to configs/machine.yaml and edit. That file is git-ignored: it holds the
+# addresses of *your* PC and board and must never be committed.
+#
+#   cp configs/machine.example.yaml configs/machine.yaml
+#
+# `rkaim doctor` reports anything missing here.
+
+board:
+  host: 192.168.138.10        # board address reachable from this PC
+  ssh_alias: lubancat         # entry in ~/.ssh/config
+  board_root: /opt/rkaim      # where the engine lives on the board
+
+net:
+  udp_port: 9999              # PC -> board frame stream
+  http_port: 8090             # board API + 7" panel
+
+profile: delta_416            # default model profile under models/

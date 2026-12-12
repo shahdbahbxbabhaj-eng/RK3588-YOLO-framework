@@ -1,0 +1,42 @@
+{
+  "profile_name": "delta_640",
+  "display_name": "三角洲 · 7 类 640",
+  "model_file": "delta_640_i8.rknn",
+  "imgsz": 640,
+  "nc": 7,
+  "class_roles": {
+    "critical": [
+      1
+    ],
+    "body": [
+      0,
+      3
+    ],
+    "friendly": [
+      2
+    ],
+    "ignore": [
+      4,
+      5,
+      6
+    ]
+  },
+  "aim_mode": "head_smart",
+  "aim_y_bias": 0.0,
+  "head_anchor_ratio": 0.13,
+  "chest_anchor_ratio": 0.3,
+  "enable_body": true,
+  "enable_friendly_veto": true,
+  "enable_ignore_down": true,
+  "fov_radius": 310.0,
+  "conf_thres": 0.45,
+  "px2cnt": 1.75,
+  "focal_px": 1280.0,
+  "kp_far": 0.48,
+  "kp_near": 0.3,
+  "pre_delay_s": 0.014,
+  "humanize": 0.6,
+  "enabled": false,
+  "auto_fire": false,
+  "auto_gain": 1.0
+}

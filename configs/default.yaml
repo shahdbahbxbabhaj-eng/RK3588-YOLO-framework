@@ -1,0 +1,30 @@
+# Factory defaults. Every key listed in rkaim/protocol.py NUMERIC/BOOLS/TEXT can be
+# overridden here, and again per profile under configs/profiles/<name>.yaml.
+#
+# Nothing in this file enables aiming: `enabled` and `auto_fire` stay false until a
+# human turns them on at runtime.
+
+state:
+  enabled: false
+  auto_fire: false
+  # safe starting point; a profile replaces these with tuned values
+  roi_px: 480.0
+  fov_radius: 128.0
+  conf_thres: 0.45
+  px2cnt: 0.80
+  focal_px: 1280.0
+  kp_far: 0.50
+  kp_near: 0.15
+  pre_delay_s: 0.014
+  humanize: 0.0
+  recoil_on: 0.0
+  trace: 0.0
+
+# Capture geometry: the ROI is a square at the centre of the desktop.
+capture:
+  resolution: "2560x1440"
+  diagonal_inch: 27.0
+  panel_aspect: "16:9"
+  fov_ratio: 0.4444     # ROI side = screen height * this ratio when roi_px is 0
+  radius_cm: 3.0        # physical aim radius, converted with the panel size above
+  viewport: "auto"

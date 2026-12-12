@@ -1,0 +1,18 @@
+{
+  "name": "delta_416",
+  "imgsz": 416,
+  "nc": 7,
+  "names": ["diren", "direntoubu", "duiyou", "xiaobing", "daodi", "bachan", "bachangtou"],
+  "layout": "decoded2",
+  "outputs": [[1, 4, 3549], [1, 7, 3549]],
+  "roles": {
+    "critical": [1, 6],
+    "body": [0, 3, 5],
+    "friendly": [2],
+    "ignore": [4]
+  },
+  "sha256": "d16fa2d6dd64e4e6f5d662ecafa6d0cee10aa6066fb16b45583d16ce9393fae6",
+  "bytes": 9919527,
+  "source": "7-class fine-tune -> 2-output ONNX (boxes,scores) -> RKNN INT8 (toolkit 2.3.0, rk3588)",
+  "created": "2026-12-12"
+}

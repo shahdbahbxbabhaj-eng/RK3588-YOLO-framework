@@ -1,0 +1,24 @@
+[Unit]
+Description=rkaim engine (NPU inference + HID servo + 8090 panel)
+Documentation=https://github.com/<owner>/rkaim
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Root is only needed to pin CPU/NPU governors. If you handle that elsewhere,
+# set User=<board-user> and drop the ExecStartPre/ExecStopPost lines.
+User=root
+WorkingDirectory=@PREFIX@
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONPATH=@PREFIX@
+ExecStartPre=/bin/sh -c 'for c in 4 5 6 7; do echo performance > /sys/devices/system/cpu/cpu$c/cpufreq/scaling_governor 2>/dev/null || true; done; echo performance > /sys/class/devfreq/fdab0000.npu/governor 2>/dev/null || true'
+ExecStart=@PYTHON@ -m rkaim board run --profile @PROFILE@ --source @SOURCE@
+ExecStopPost=/bin/sh -c 'for c in 0 1 2 3 4 5 6 7; do echo ondemand > /sys/devices/system/cpu/cpu$c/cpufreq/scaling_governor 2>/dev/null || true; done; echo rknpu_ondemand > /sys/class/devfreq/fdab0000.npu/governor 2>/dev/null || true'
+Restart=on-failure
+RestartSec=3
+Nice=-5
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target
